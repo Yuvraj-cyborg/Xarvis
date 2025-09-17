@@ -1,0 +1,7 @@
+transformers
+requests
+faster-whisper 
+sounddevice 
+numpy
+python-dotenv
+google-generative-ai
